@@ -2,7 +2,7 @@
 
 `./giterate.sh <source> <dest> <time> <chunks>`
 
-Writes the source file at the provided destination in increments, or "chunks".
+Writes the source file at the provided destination in increments, or "chunks", with periodic commits.
 
 ### Arguments
 - *source* : _string_

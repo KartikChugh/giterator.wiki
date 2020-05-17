@@ -5,7 +5,7 @@
 Writes the source file at the provided destination in increments, or "chunks", with periodic commits.
 
 ### Arguments
-- *source* : _string_
+- source : _string_
 
 Path to file to read from.
 - dest : _string_
